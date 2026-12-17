@@ -1,0 +1,1345 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DEVORA // ANON — Anonymous Web Studio</title>
+  <meta name="description" content="Anonymous freelance web development studio helping businesses, startups, and entrepreneurs build modern, responsive websites.">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="018b56eca78808a2===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent-blue': '#0F766E',
+        'accent-purple': '#9B4500',
+        'success': '#10B981',
+        'on-success': '#022C22',
+        'light-primary': '#005C55',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F766E',
+        'light-on-primary-container': '#A3FAEF',
+        'light-secondary': '#9B4500',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FD8A42',
+        'light-on-secondary-container': '#682C00',
+        'light-tertiary': '#7F4025',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F5',
+        'light-on-background': '#1E1B19',
+        'light-surface': '#FFF8F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FAF2EE',
+        'light-surface-container': '#F4ECE8',
+        'light-surface-container-high': '#EEE7E3',
+        'light-surface-container-highest': '#E9E1DD',
+        'light-on-surface': '#1E1B19',
+        'light-on-surface-variant': '#3E4947',
+        'light-outline': '#6E7977',
+        'light-outline-variant': '#BDC9C6',
+        'dark-primary': '#80D5CB',
+        'dark-on-primary': '#003733',
+        'dark-primary-container': '#0F766E',
+        'dark-on-primary-container': '#A3FAEF',
+        'dark-secondary': '#FFB68E',
+        'dark-on-secondary': '#532200',
+        'dark-secondary-container': '#AB4C00',
+        'dark-on-secondary-container': '#FFE2D5',
+        'dark-tertiary': '#FFB598',
+        'dark-on-tertiary': '#552007',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#161311',
+        'dark-on-background': '#E9E1DD',
+        'dark-surface': '#161311',
+        'dark-surface-container-lowest': '#100E0C',
+        'dark-surface-container-low': '#1E1B19',
+        'dark-surface-container': '#221F1D',
+        'dark-surface-container-high': '#2D2927',
+        'dark-surface-container-highest': '#383432',
+        'dark-on-surface': '#E9E1DD',
+        'dark-on-surface-variant': '#BDC9C6',
+        'dark-outline': '#889391',
+        'dark-outline-variant': '#3E4947',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Display"', 'sans-serif'],
+        'headline': ['"Red Hat Display"', 'sans-serif'],
+        'title': ['"Red Hat Display"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .card-3d {
+      transform: perspective(1100px) rotateY(-5deg) rotateX(2deg);
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .card-3d:hover {
+      transform: perspective(1100px) rotateY(0deg) rotateX(0deg) translateY(-4px);
+    }
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] {
+      display: none !important;
+    }
+    @media (max-width: 1023px) {
+      .card-3d {
+        transform: none;
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      .card-3d {
+        transform: none;
+      }
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-dark-primary-container selection:text-dark-on-primary-container">
+  <div class="min-h-screen flex flex-col bg-dark-surface text-dark-on-surface">
+
+    <!-- Sticky Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-dark-surface-container-lowest border-b border-dark-outline-variant">
+      <div class="max-w-6xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+        <a href="#home" class="inline-flex items-center gap-gutter-sm text-dark-on-surface hover:text-dark-primary transition-colors duration-state-change ease-state-change">
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded bg-dark-primary-container text-dark-on-primary-container">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shield_lock</span>
+          </span>
+          <span data-design-text-token="title-lg" class="font-headline text-title-lg text-dark-on-surface">DEVORA // ANON</span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="#home" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-primary transition-colors duration-state-change"><span data-design-text-token="label-lg">Home</span></a>
+          <a href="#about" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-primary transition-colors duration-state-change"><span data-design-text-token="label-lg">About</span></a>
+          <a href="#services" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-primary transition-colors duration-state-change"><span data-design-text-token="label-lg">Services</span></a>
+          <a href="#portfolio" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-primary transition-colors duration-state-change"><span data-design-text-token="label-lg">Portfolio</span></a>
+          <a href="#process" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-primary transition-colors duration-state-change"><span data-design-text-token="label-lg">My Process</span></a>
+          <a href="#contact" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-primary transition-colors duration-state-change"><span data-design-text-token="label-lg">Contact</span></a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-primary -->
+          <a href="#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded bg-dark-primary-container text-dark-on-primary-container font-label text-label-lg hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary transition-opacity duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Hire Me</span>
+          </a>
+
+          <!-- Mobile Menu Toggle -->
+          <!-- COMPONENT: button-icon -->
+          <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-dark-outline-variant bg-dark-surface-container text-dark-on-surface hover:bg-dark-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary transition-colors duration-state-change">
+            <span id="mobile-menu-icon" class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <nav id="mobile-menu" aria-label="Mobile Navigation" hidden class="lg:hidden border-t border-dark-outline-variant bg-dark-surface-container-low px-gutter-lg py-gutter-md">
+        <div class="flex flex-col gap-gutter-sm">
+          <a href="#home" class="mobile-nav-link py-2 font-label text-label-lg text-dark-on-surface hover:text-dark-primary"><span data-design-text-token="label-lg">Home</span></a>
+          <a href="#about" class="mobile-nav-link py-2 font-label text-label-lg text-dark-on-surface hover:text-dark-primary"><span data-design-text-token="label-lg">About</span></a>
+          <a href="#services" class="mobile-nav-link py-2 font-label text-label-lg text-dark-on-surface hover:text-dark-primary"><span data-design-text-token="label-lg">Services</span></a>
+          <a href="#portfolio" class="mobile-nav-link py-2 font-label text-label-lg text-dark-on-surface hover:text-dark-primary"><span data-design-text-token="label-lg">Portfolio</span></a>
+          <a href="#process" class="mobile-nav-link py-2 font-label text-label-lg text-dark-on-surface hover:text-dark-primary"><span data-design-text-token="label-lg">My Process</span></a>
+          <a href="#contact" class="mobile-nav-link py-2 font-label text-label-lg text-dark-on-surface hover:text-dark-primary"><span data-design-text-token="label-lg">Contact</span></a>
+          <a href="#contact" class="mobile-nav-link mt-gutter-sm inline-flex items-center justify-center px-gutter-lg py-3 rounded bg-dark-primary-container text-dark-on-primary-container font-label text-label-lg"><span data-design-text-token="label-lg">Hire Me</span></a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- 1. Hero Section -->
+      <section id="home" class="py-section bg-dark-surface text-dark-on-surface border-b border-dark-outline-variant">
+        <div class="max-w-6xl mx-auto px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-7 flex flex-col items-start gap-gutter-lg">
+            <!-- Availability Indicator -->
+            <div class="inline-flex items-center gap-gutter-sm px-3.5 py-1.5 rounded-full bg-dark-surface-container border border-dark-outline-variant">
+              <!-- COMPONENT: badge-dot -->
+              <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Available for Freelance Projects" class="inline-block w-2.5 h-2.5 rounded-full bg-success"></span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface">Available for Freelance Projects</span>
+            </div>
+
+            <!-- Main Headline -->
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-dark-on-surface text-balance">
+              I Build Modern Websites That Help Businesses <span class="text-dark-primary">Grow.</span>
+            </h1>
+
+            <!-- Supporting Text -->
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface-variant max-w-prose text-pretty">
+              Helping businesses, startups and entrepreneurs establish a powerful online presence through professional, responsive and user-friendly websites.
+            </p>
+
+            <!-- CTA Buttons -->
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <a href="#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded bg-dark-primary-container text-dark-on-primary-container font-label text-label-lg hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary transition-opacity duration-state-change">
+                <span data-design-text-token="label-lg">Let&#39;s Work Together</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+
+              <a href="#portfolio" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded border border-dark-outline-variant bg-dark-surface-container text-dark-on-surface font-label text-label-lg hover:bg-dark-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">View My Work</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Hero UI & Analytics Showcase -->
+          <div class="lg:col-span-5">
+            <div class="card-3d rounded-lg overflow-hidden border border-dark-outline-variant bg-dark-surface-container p-gutter-sm flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between px-2 pt-1 font-label text-label-sm text-dark-primary">
+                <span>IDENTITY // REDACTED</span>
+                <span class="text-success">● ANON_STUDIO</span>
+              </div>
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrASLyibKgwC7G-5CXcOQUilApFjMY00fffShXp8xY5ZqrW-9wYQiPieN0S_zv9hkZzohjEe_XE9ylkRngitxjEjm375gdDIIK6gX5Barr5YPtr6rph2QIfe3obr21LWS1b_unPHkr2HeQNS_qsUUDmBfCMP1kmZsmKFgCtyJk2mLX7y8AjLev7ljHmFY7Gmr8kdpVKfoX5vOmWGAsF5BTuBqXOscIfTRXnnLewfm_ZdkR6S9iU_Kv1FSlrDGtBf" alt="Modern laptop displaying web development code and floating analytics UI cards" class="w-full aspect-video rounded-md object-cover border border-dark-outline-variant" data-stitch-original-src="a38d3c7247413418===../../images/hero_developer_mockup.jpg">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. About Me Section -->
+      <section id="about" class="py-section bg-dark-surface-container-low border-b border-dark-outline-variant">
+        <div class="max-w-6xl mx-auto px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <!-- About Intro & Skills -->
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary uppercase">About Me</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface text-balance">
+                A Little About Me
+              </h2>
+            </div>
+
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface-variant max-w-prose text-pretty">
+              I&#39;m a freelance web developer passionate about creating beautiful, functional and user-friendly websites. I help businesses build their online presence with modern web technologies, business analytics insights, and creative solutions.
+            </p>
+
+            <!-- Skills -->
+            <div class="flex flex-col gap-gutter-sm">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Core Technologies &amp; Capabilities</h3>
+              <div class="flex flex-wrap gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="px-3 py-1.5 rounded-full bg-dark-surface-container border border-dark-outline-variant font-label text-label-sm text-dark-on-surface">React</span>
+                <span data-design-text-token="label-sm" class="px-3 py-1.5 rounded-full bg-dark-surface-container border border-dark-outline-variant font-label text-label-sm text-dark-on-surface">Vite</span>
+                <span data-design-text-token="label-sm" class="px-3 py-1.5 rounded-full bg-dark-surface-container border border-dark-outline-variant font-label text-label-sm text-dark-on-surface">Tailwind CSS</span>
+                <span data-design-text-token="label-sm" class="px-3 py-1.5 rounded-full bg-dark-surface-container border border-dark-outline-variant font-label text-label-sm text-dark-on-surface">JavaScript (ES6+)</span>
+                <span data-design-text-token="label-sm" class="px-3 py-1.5 rounded-full bg-dark-surface-container border border-dark-outline-variant font-label text-label-sm text-dark-on-surface">Business Analytics</span>
+                <span data-design-text-token="label-sm" class="px-3 py-1.5 rounded-full bg-dark-surface-container border border-dark-outline-variant font-label text-label-sm text-dark-on-surface">Responsive UI</span>
+                <span data-design-text-token="label-sm" class="px-3 py-1.5 rounded-full bg-dark-surface-container border border-dark-outline-variant font-label text-label-sm text-dark-on-surface">Semantic HTML5</span>
+                <span data-design-text-token="label-sm" class="px-3 py-1.5 rounded-full bg-dark-surface-container border border-dark-outline-variant font-label text-label-sm text-dark-on-surface">Accessibility</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Approach & Quality Cards -->
+          <div class="lg:col-span-6 grid grid-cols-1 gap-gutter-md">
+            <article class="flex flex-col gap-gutter-xs p-gutter-lg rounded-md bg-dark-surface-container border border-dark-outline-variant">
+              <div class="flex items-center gap-gutter-sm text-dark-primary">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">architecture</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Development Approach</h3>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">
+                Clean, semantic code paired with mobile-first layouts so every visitor gets a fast, intuitive experience on any device.
+              </p>
+            </article>
+
+            <article class="flex flex-col gap-gutter-xs p-gutter-lg rounded-md bg-dark-surface-container border border-dark-outline-variant">
+              <div class="flex items-center gap-gutter-sm text-dark-primary">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">analytics</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Data-Informed Business Analytics</h3>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">
+                Practical tracking of visitor traffic, user journeys, and key conversion actions so you can make informed business decisions.
+              </p>
+            </article>
+
+            <article class="flex flex-col gap-gutter-xs p-gutter-lg rounded-md bg-dark-surface-container border border-dark-outline-variant">
+              <div class="flex items-center gap-gutter-sm text-success">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">verified</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Commitment to Quality</h3>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">
+                Thoughtful attention to detail, transparent communication at every step, and thorough cross-browser testing before launch.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Services Section (Luminous Slate Stage) -->
+      <section id="services" class="py-section bg-dark-surface text-dark-on-surface border-b border-dark-outline-variant">
+        <div class="max-w-6xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm max-w-2xl">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary uppercase">Services</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface text-balance">
+              What I Can Do For Your Business
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+              Tailored web design and development services focused on clarity, usability, and helping your business stand out online.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- Service 1 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-dark-surface-container border border-dark-outline-variant hover:border-dark-primary transition-colors duration-state-change">
+              <div class="flex flex-col gap-gutter-md">
+                <span class="inline-flex items-center justify-center w-11 h-11 rounded bg-dark-surface-container-high text-dark-primary">
+                  <span class="material-symbols-outlined text-headline-md" aria-hidden="true">business_center</span>
+                </span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-dark-on-surface">Business Website Development</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">Professional websites for small and medium-sized businesses.</p>
+                </div>
+              </div>
+              <footer class="pt-gutter-sm border-t border-dark-outline-variant">
+                <button type="button" data-service="Business Website" class="service-learn-more inline-flex items-center gap-gutter-xs font-label text-label-lg text-dark-primary hover:underline">
+                  <span data-design-text-token="label-lg">Learn More</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Service 2 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-dark-surface-container border border-dark-outline-variant hover:border-dark-primary transition-colors duration-state-change">
+              <div class="flex flex-col gap-gutter-md">
+                <span class="inline-flex items-center justify-center w-11 h-11 rounded bg-dark-surface-container-high text-dark-primary">
+                  <span class="material-symbols-outlined text-headline-md" aria-hidden="true">ads_click</span>
+                </span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-dark-on-surface">Landing Page Development</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">Conversion-focused landing pages for products, services and campaigns.</p>
+                </div>
+              </div>
+              <footer class="pt-gutter-sm border-t border-dark-outline-variant">
+                <button type="button" data-service="Landing Page" class="service-learn-more inline-flex items-center gap-gutter-xs font-label text-label-lg text-dark-primary hover:underline">
+                  <span data-design-text-token="label-lg">Learn More</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Service 3 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-dark-surface-container border border-dark-outline-variant hover:border-dark-primary transition-colors duration-state-change">
+              <div class="flex flex-col gap-gutter-md">
+                <span class="inline-flex items-center justify-center w-11 h-11 rounded bg-dark-surface-container-high text-dark-on-surface-variant">
+                  <span class="material-symbols-outlined text-headline-md" aria-hidden="true">badge</span>
+                </span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-dark-on-surface">Portfolio Website Development</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">Personal portfolios for professionals, creators and freelancers.</p>
+                </div>
+              </div>
+              <footer class="pt-gutter-sm border-t border-dark-outline-variant">
+                <button type="button" data-service="Portfolio Website" class="service-learn-more inline-flex items-center gap-gutter-xs font-label text-label-lg text-dark-primary hover:underline">
+                  <span data-design-text-token="label-lg">Learn More</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Service 4 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-dark-surface-container border border-dark-outline-variant hover:border-dark-primary transition-colors duration-state-change">
+              <div class="flex flex-col gap-gutter-md">
+                <span class="inline-flex items-center justify-center w-11 h-11 rounded bg-dark-surface-container-high text-dark-primary">
+                  <span class="material-symbols-outlined text-headline-md" aria-hidden="true">shopping_bag</span>
+                </span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-dark-on-surface">E-commerce Website Development</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">Online stores with product displays and shopping functionality.</p>
+                </div>
+              </div>
+              <footer class="pt-gutter-sm border-t border-dark-outline-variant">
+                <button type="button" data-service="E-commerce Store" class="service-learn-more inline-flex items-center gap-gutter-xs font-label text-label-lg text-dark-primary hover:underline">
+                  <span data-design-text-token="label-lg">Learn More</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Service 5 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-dark-surface-container border border-dark-outline-variant hover:border-dark-primary transition-colors duration-state-change">
+              <div class="flex flex-col gap-gutter-md">
+                <span class="inline-flex items-center justify-center w-11 h-11 rounded bg-dark-surface-container-high text-dark-on-surface-variant">
+                  <span class="material-symbols-outlined text-headline-md" aria-hidden="true">auto_fix_high</span>
+                </span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-dark-on-surface">Website Redesign</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">Modernize outdated websites with improved layouts and user experiences.</p>
+                </div>
+              </div>
+              <footer class="pt-gutter-sm border-t border-dark-outline-variant">
+                <button type="button" data-service="Website Redesign" class="service-learn-more inline-flex items-center gap-gutter-xs font-label text-label-lg text-dark-primary hover:underline">
+                  <span data-design-text-token="label-lg">Learn More</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Service 6 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-dark-surface-container border border-dark-outline-variant hover:border-dark-primary transition-colors duration-state-change">
+              <div class="flex flex-col gap-gutter-md">
+                <span class="inline-flex items-center justify-center w-11 h-11 rounded bg-dark-surface-container-high text-dark-primary">
+                  <span class="material-symbols-outlined text-headline-md" aria-hidden="true">build_circle</span>
+                </span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-dark-on-surface">Website Maintenance</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">Website updates, bug fixes and ongoing improvements.</p>
+                </div>
+              </div>
+              <footer class="pt-gutter-sm border-t border-dark-outline-variant">
+                <button type="button" data-service="Website Maintenance" class="service-learn-more inline-flex items-center gap-gutter-xs font-label text-label-lg text-dark-primary hover:underline">
+                  <span data-design-text-token="label-lg">Learn More</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </button>
+              </footer>
+            </article>
+          </div>
+
+          <!-- Business Analytics & Insights Highlight -->
+          <article class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-lg p-gutter-lg rounded-md bg-dark-surface-container border border-dark-primary/50 transition-colors duration-state-change">
+            <div class="flex items-start gap-gutter-md">
+              <span class="inline-flex items-center justify-center w-11 h-11 rounded bg-dark-surface-container-high text-dark-primary shrink-0">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">monitoring</span>
+              </span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-dark-on-surface">Business Analytics &amp; Performance Insights</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant max-w-2xl">Track visitor behavior, traffic sources, and key conversion actions with clear analytics setup so you can understand how your website supports your business.</p>
+              </div>
+            </div>
+            <button type="button" data-service="Business Analytics" class="service-learn-more shrink-0 inline-flex items-center gap-gutter-xs px-gutter-lg py-2.5 rounded border border-dark-primary/50 bg-dark-surface-container-high font-label text-label-lg text-dark-primary hover:border-dark-primary transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Add Analytics</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </button>
+          </article>
+        </div>
+      </section>
+
+      <!-- 4. Portfolio / My Work Section -->
+      <section id="portfolio" class="py-section bg-dark-surface-container-low border-b border-dark-outline-variant">
+        <div class="max-w-6xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm max-w-2xl">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary uppercase">Portfolio</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface text-balance">
+                Some of My Recent Work
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+                Explore live websites I have built alongside clearly labelled demonstration concepts across key industries.
+              </p>
+            </div>
+
+            <!-- Filter Tabs -->
+            <div role="tablist" aria-label="Filter portfolio projects" class="inline-flex flex-wrap items-center gap-gutter-xs p-1 rounded bg-dark-surface-container border border-dark-outline-variant">
+              <button type="button" role="tab" aria-selected="true" data-filter="all" class="portfolio-filter px-3.5 py-2 rounded-sm font-label text-label-lg bg-dark-primary-container text-dark-on-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">All Work</span>
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-filter="live" class="portfolio-filter px-3.5 py-2 rounded-sm font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">My Live Websites</span>
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-filter="demo" class="portfolio-filter px-3.5 py-2 rounded-sm font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Demo Concepts</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Subsection: Live Developer Websites -->
+          <div id="live-websites-group" class="flex flex-col gap-gutter-lg">
+            <div class="flex items-center justify-between gap-gutter-md border-b border-dark-outline-variant pb-gutter-sm">
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface">My Live Developer Websites</h3>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">3 Deployed Projects</span>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+              <!-- Live 1: Aurelia Estate -->
+              <article data-category="live" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="portfolio-card h-full flex flex-col justify-between rounded-md overflow-hidden bg-dark-surface-container border border-dark-outline-variant hover:border-dark-primary transition-colors duration-state-change">
+                <div class="flex flex-col">
+                  <div class="relative aspect-video bg-dark-surface-container-high overflow-hidden">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrCA2TC6gkj5dPnxsDHKCl_pGdRxVnkzqZDsxx68l8OxrRHdbYZseq4ecBRtRTg6lcZn3u0nO4du31q2pdsorR-8VMvaTYH8xNCOP5CZ0QR0IftHW9FqF5yG6bL0p6KkE1h4Zy2WucIJNdWGk_7CKbg3SA1LbK5elCqjBxKkCH_NqJZ5-nx_yGPERjS5QHHuyFo-Y1BtcbvJiKQUm3cBRwAeZEUGWn_KM6jFJlgArQydup4VEoYXLdGVWn1HgWE" alt="Aurelia Estate website mockup" class="w-full h-full object-cover" data-stitch-original-src="0e322dd4094ff2d4===../../images/live_aurelia_estate.jpg">
+                  </div>
+                  <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                    <div class="flex items-center justify-between gap-gutter-sm">
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary">Real Estate</span>
+                      <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-success text-on-success font-label text-label-sm">
+                        <span data-design-text-token="label-sm">Live Website</span>
+                      </span>
+                    </div>
+                    <h4 data-design-text-token="title-lg" class="font-headline text-title-lg text-dark-on-surface">Aurelia Estate</h4>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Modern real estate showcase website featuring property listings, clean architectural layout, and responsive browsing.</p>
+                  </div>
+                </div>
+                <footer class="px-gutter-lg py-gutter-md border-t border-dark-outline-variant flex items-center justify-between gap-gutter-sm">
+                  <a href="https://aureliaestate-one.vercel.app" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-dark-primary hover:underline">
+                    <span data-design-text-token="label-lg">Visit Live Site</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+                  </a>
+                  <button type="button" data-project="aurelia" class="view-project-btn font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface">
+                    <span data-design-text-token="label-lg">Details</span>
+                  </button>
+                </footer>
+              </article>
+
+              <!-- Live 2: ShopEasy -->
+              <article data-category="live" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="portfolio-card h-full flex flex-col justify-between rounded-md overflow-hidden bg-dark-surface-container border border-dark-outline-variant hover:border-dark-primary transition-colors duration-state-change">
+                <div class="flex flex-col">
+                  <div class="relative aspect-video bg-dark-surface-container-high overflow-hidden">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrBeoY9m2EeW0fXVbTSDHmMAWL52BBDL3y2GxfXdHdXrM5fK5493K0Kbd7KBZzM-MGmW_cXhR6uaiwJIZU0jhA0OCG7KLy6-Aiwrst2EmlxE4XQWRyWasdRkPigyXQw0Flk3cD2GvYmwfVtRn4ZjwbZ5UC8mWFf5ZTXDVjKzL6n4ifq7ftmL-Ec1gO2cRTKi2ycE89XSNFt-t-qJO0t4V1mRWmZWxfrLFQtUbp_yCNtYxsh0hhwfyw" alt="ShopEasy e-commerce website mockup" class="w-full h-full object-cover" data-stitch-original-src="13c2d9e5655f2756===../../images/live_shopeasy.jpg">
+                  </div>
+                  <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                    <div class="flex items-center justify-between gap-gutter-sm">
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary">E-commerce</span>
+                      <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-success text-on-success font-label text-label-sm">
+                        <span data-design-text-token="label-sm">Live Website</span>
+                      </span>
+                    </div>
+                    <h4 data-design-text-token="title-lg" class="font-headline text-title-lg text-dark-on-surface">ShopEasy</h4>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Online shopping storefront built with intuitive product discovery, category filtering, and streamlined cart UX.</p>
+                  </div>
+                </div>
+                <footer class="px-gutter-lg py-gutter-md border-t border-dark-outline-variant flex items-center justify-between gap-gutter-sm">
+                  <a href="https://shopeasy-rho-five.vercel.app" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-dark-primary hover:underline">
+                    <span data-design-text-token="label-lg">Visit Live Site</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+                  </a>
+                  <button type="button" data-project="shopeasy" class="view-project-btn font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface">
+                    <span data-design-text-token="label-lg">Details</span>
+                  </button>
+                </footer>
+              </article>
+
+              <!-- Live 3: The Urban Plate -->
+              <article data-category="live" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="portfolio-card h-full flex flex-col justify-between rounded-md overflow-hidden bg-dark-surface-container border border-dark-outline-variant hover:border-dark-primary transition-colors duration-state-change">
+                <div class="flex flex-col">
+                  <div class="relative aspect-video bg-dark-surface-container-high overflow-hidden">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrAcu_VblXyBSBCIAmtOTFF0afmsZb4qQxYxzLVSy6PTepNLplW5EX-c_Jiv0UwwPv94e4nBSJi-p5AkpxfWy-wGX1pFK7VeQ0QpUuklBGjoaC_ZsJqg-nz_xBnQV68VGVdULErM2BGeNWc15cMeInz8uKye0zv5XZKAdfNRSVfZ-kU_tX7QRY_KFqDayyugh242dlKxmGfZwvBdydfjX-3jtj-NfY1XJAVcpeNYSWAffiBd99rjlJrkrQ" alt="The Urban Plate restaurant website mockup" class="w-full h-full object-cover" data-stitch-original-src="88a5331c53e195bc===../../images/live_urban_plate.jpg">
+                  </div>
+                  <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                    <div class="flex items-center justify-between gap-gutter-sm">
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary">Restaurant</span>
+                      <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-success text-on-success font-label text-label-sm">
+                        <span data-design-text-token="label-sm">Live Website</span>
+                      </span>
+                    </div>
+                    <h4 data-design-text-token="title-lg" class="font-headline text-title-lg text-dark-on-surface">The Urban Plate</h4>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Contemporary restaurant website highlighting seasonal menus, dining atmosphere, and effortless mobile navigation.</p>
+                  </div>
+                </div>
+                <footer class="px-gutter-lg py-gutter-md border-t border-dark-outline-variant flex items-center justify-between gap-gutter-sm">
+                  <a href="https://theurbanplate-one.vercel.app/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-dark-primary hover:underline">
+                    <span data-design-text-token="label-lg">Visit Live Site</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+                  </a>
+                  <button type="button" data-project="urbanplate" class="view-project-btn font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface">
+                    <span data-design-text-token="label-lg">Details</span>
+                  </button>
+                </footer>
+              </article>
+            </div>
+          </div>
+
+          <!-- Subsection: Demo / Concept Projects -->
+          <div id="demo-concepts-group" class="flex flex-col gap-gutter-lg">
+            <div class="flex items-center justify-between gap-gutter-md border-b border-dark-outline-variant pb-gutter-sm">
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface">Demonstration Concept Projects</h3>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">4 Sample Concepts</span>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+              <!-- Demo 1: Business Website Concept -->
+              <article data-category="demo" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="portfolio-card h-full flex flex-col justify-between rounded-md overflow-hidden bg-dark-surface-container border border-dark-outline-variant hover:border-dark-primary transition-colors duration-state-change">
+                <div class="flex flex-col">
+                  <div class="relative aspect-video bg-dark-surface-container-high overflow-hidden">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrCiedKVBOm4CgzveUfPd-2aDY7kD7kfQnshFnsUQLHvN514JMdXi6t0cgJ3VuPjiUUlzrlihnCwtrEJvQiK8fxNPRbVUQL-ZZ_31wvGZ9rhCAV_jZjscVrZCkeem15h5gT7BWhZytg1h2VKsJizwcTNhaeWNU_NVhqGcu92pt9WCEmecGmsoBMfKJx5dF-DSh_7mNOO5dgBV5P3uEVsZ2deAK1RltCBP_ey3EwAnAnvNrGG8OV8ot6QWG7RS4ADgQ" alt="Business Website Concept mockup" class="w-full h-full object-cover" data-stitch-original-src="d27815f0cdd22543===../../images/demo_business_concept.jpg">
+                  </div>
+                  <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                    <div class="flex items-center justify-between gap-gutter-sm">
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-secondary">Business Website</span>
+                      <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-dark-surface-container-high border border-dark-outline-variant text-dark-primary font-label text-label-sm">
+                        <span data-design-text-token="label-sm">Demo Project</span>
+                      </span>
+                    </div>
+                    <h4 data-design-text-token="title-lg" class="font-headline text-title-lg text-dark-on-surface">Business Website Concept</h4>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">A demonstration layout for a B2B consulting firm featuring clear service tiers, trust signals, and lead capture.</p>
+                  </div>
+                </div>
+                <footer class="px-gutter-lg py-gutter-md border-t border-dark-outline-variant flex items-center justify-between">
+                  <button type="button" data-project="demo-business" class="view-project-btn inline-flex items-center gap-gutter-xs font-label text-label-lg text-dark-primary hover:underline">
+                    <span data-design-text-token="label-lg">View Project</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </button>
+                </footer>
+              </article>
+
+              <!-- Demo 2: Restaurant Website Concept -->
+              <article data-category="demo" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="portfolio-card h-full flex flex-col justify-between rounded-md overflow-hidden bg-dark-surface-container border border-dark-outline-variant hover:border-dark-primary transition-colors duration-state-change">
+                <div class="flex flex-col">
+                  <div class="relative aspect-video bg-dark-surface-container-high overflow-hidden">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrAcu_VblXyBSBCIAmtOTFF0afmsZb4qQxYxzLVSy6PTepNLplW5EX-c_Jiv0UwwPv94e4nBSJi-p5AkpxfWy-wGX1pFK7VeQ0QpUuklBGjoaC_ZsJqg-nz_xBnQV68VGVdULErM2BGeNWc15cMeInz8uKye0zv5XZKAdfNRSVfZ-kU_tX7QRY_KFqDayyugh242dlKxmGfZwvBdydfjX-3jtj-NfY1XJAVcpeNYSWAffiBd99rjlJrkrQ" alt="Restaurant Website Concept mockup" class="w-full h-full object-cover" data-stitch-original-src="88a5331c53e195bc===../../images/live_urban_plate.jpg">
+                  </div>
+                  <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                    <div class="flex items-center justify-between gap-gutter-sm">
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-secondary">Hospitality</span>
+                      <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-dark-surface-container-high border border-dark-outline-variant text-dark-primary font-label text-label-sm">
+                        <span data-design-text-token="label-sm">Demo Project</span>
+                      </span>
+                    </div>
+                    <h4 data-design-text-token="title-lg" class="font-headline text-title-lg text-dark-on-surface">Restaurant Website Concept</h4>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">A sample hospitality site concept with scannable menu categories, location details, and table inquiry flow.</p>
+                  </div>
+                </div>
+                <footer class="px-gutter-lg py-gutter-md border-t border-dark-outline-variant flex items-center justify-between">
+                  <button type="button" data-project="demo-restaurant" class="view-project-btn inline-flex items-center gap-gutter-xs font-label text-label-lg text-dark-primary hover:underline">
+                    <span data-design-text-token="label-lg">View Project</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </button>
+                </footer>
+              </article>
+
+              <!-- Demo 3: Personal Portfolio Concept -->
+              <article data-category="demo" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="portfolio-card h-full flex flex-col justify-between rounded-md overflow-hidden bg-dark-surface-container border border-dark-outline-variant hover:border-dark-primary transition-colors duration-state-change">
+                <div class="flex flex-col">
+                  <div class="relative aspect-video bg-dark-surface-container-high overflow-hidden">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrAFayHUbcaTP2PYfQsOIPMLcByOeyT02E69Yl_9drapRrmniXhPLEfOqgA9PcN5QPpjem6VRfCa6MZAQCMozIQe6wfPCQ2bhr2zGDCDW0C9FyB4nxJk0A9eQzJfLyhR2_VBw-2raAweeylxBN3OuyNjhXpPvzuGP88oMxBOzNvfbAQ7XaQVYz2_gLM_KBD7plxJAB7LVHPczAmn1d-zLNDjGJOOMV1M7M75AjpexMrfyIFIzUwlu-zGt6yFKPyLqA" alt="Personal Portfolio Concept mockup" class="w-full h-full object-cover" data-stitch-original-src="93b6866654db8b73===../../images/demo_portfolio_concept.jpg">
+                  </div>
+                  <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                    <div class="flex items-center justify-between gap-gutter-sm">
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-secondary">Personal Brand</span>
+                      <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-dark-surface-container-high border border-dark-outline-variant text-dark-primary font-label text-label-sm">
+                        <span data-design-text-token="label-sm">Demo Project</span>
+                      </span>
+                    </div>
+                    <h4 data-design-text-token="title-lg" class="font-headline text-title-lg text-dark-on-surface">Personal Portfolio Concept</h4>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">A demonstration personal site for independent creatives and consultants with a focused case-study layout.</p>
+                  </div>
+                </div>
+                <footer class="px-gutter-lg py-gutter-md border-t border-dark-outline-variant flex items-center justify-between">
+                  <button type="button" data-project="demo-portfolio" class="view-project-btn inline-flex items-center gap-gutter-xs font-label text-label-lg text-dark-primary hover:underline">
+                    <span data-design-text-token="label-lg">View Project</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </button>
+                </footer>
+              </article>
+
+              <!-- Demo 4: E-commerce Website Concept -->
+              <article data-category="demo" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="portfolio-card h-full flex flex-col justify-between rounded-md overflow-hidden bg-dark-surface-container border border-dark-outline-variant hover:border-dark-primary transition-colors duration-state-change">
+                <div class="flex flex-col">
+                  <div class="relative aspect-video bg-dark-surface-container-high overflow-hidden">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrBeoY9m2EeW0fXVbTSDHmMAWL52BBDL3y2GxfXdHdXrM5fK5493K0Kbd7KBZzM-MGmW_cXhR6uaiwJIZU0jhA0OCG7KLy6-Aiwrst2EmlxE4XQWRyWasdRkPigyXQw0Flk3cD2GvYmwfVtRn4ZjwbZ5UC8mWFf5ZTXDVjKzL6n4ifq7ftmL-Ec1gO2cRTKi2ycE89XSNFt-t-qJO0t4V1mRWmZWxfrLFQtUbp_yCNtYxsh0hhwfyw" alt="E-commerce Website Concept mockup" class="w-full h-full object-cover" data-stitch-original-src="13c2d9e5655f2756===../../images/live_shopeasy.jpg">
+                  </div>
+                  <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                    <div class="flex items-center justify-between gap-gutter-sm">
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-secondary">E-commerce</span>
+                      <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-dark-surface-container-high border border-dark-outline-variant text-dark-primary font-label text-label-sm">
+                        <span data-design-text-token="label-sm">Demo Project</span>
+                      </span>
+                    </div>
+                    <h4 data-design-text-token="title-lg" class="font-headline text-title-lg text-dark-on-surface">E-commerce Website Concept</h4>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">A demonstration storefront concept showcasing clean product cards, quick-view drawers, and mobile checkout.</p>
+                  </div>
+                </div>
+                <footer class="px-gutter-lg py-gutter-md border-t border-dark-outline-variant flex items-center justify-between">
+                  <button type="button" data-project="demo-ecommerce" class="view-project-btn inline-flex items-center gap-gutter-xs font-label text-label-lg text-dark-primary hover:underline">
+                    <span data-design-text-token="label-lg">View Project</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </button>
+                </footer>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. My Development Process (Luminous Slate Stage) -->
+      <section id="process" class="py-section bg-dark-surface text-dark-on-surface border-b border-dark-outline-variant">
+        <div class="max-w-6xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm max-w-2xl">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary uppercase">My Process</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface text-balance">
+              How We Bring Your Website to Life
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+              A structured five-step workflow that keeps every project transparent, predictable, and on schedule.
+            </p>
+          </div>
+
+          <ol class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-gutter-md items-stretch">
+            <li class="h-full flex flex-col gap-gutter-md p-gutter-lg rounded-md bg-dark-surface-container border border-dark-outline-variant">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary">Step 1</span>
+                <span class="material-symbols-outlined text-title-lg text-dark-primary" aria-hidden="true">explore</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-dark-on-surface">Discovery</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Understand the client&#39;s business, goals and requirements.</p>
+            </li>
+
+            <li class="h-full flex flex-col gap-gutter-md p-gutter-lg rounded-md bg-dark-surface-container border border-dark-outline-variant">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary">Step 2</span>
+                <span class="material-symbols-outlined text-title-lg text-dark-secondary" aria-hidden="true">design_services</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-dark-on-surface">Planning and Design</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Create the website structure, visual design and layout.</p>
+            </li>
+
+            <li class="h-full flex flex-col gap-gutter-md p-gutter-lg rounded-md bg-dark-surface-container border border-dark-outline-variant">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary">Step 3</span>
+                <span class="material-symbols-outlined text-title-lg text-dark-primary" aria-hidden="true">terminal</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-dark-on-surface">Development</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Build the website using modern technologies.</p>
+            </li>
+
+            <li class="h-full flex flex-col gap-gutter-md p-gutter-lg rounded-md bg-dark-surface-container border border-dark-outline-variant">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary">Step 4</span>
+                <span class="material-symbols-outlined text-title-lg text-dark-secondary" aria-hidden="true">fact_check</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-dark-on-surface">Testing and Revisions</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Test responsiveness, functionality and performance.</p>
+            </li>
+
+            <li class="h-full flex flex-col gap-gutter-md p-gutter-lg rounded-md bg-dark-surface-container border border-dark-outline-variant">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary">Step 5</span>
+                <span class="material-symbols-outlined text-title-lg text-success" aria-hidden="true">rocket_launch</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-dark-on-surface">Launch</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Deploy the finished website and hand it over to the client.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- 6. Why Choose Me? -->
+      <section id="why-me" class="py-section bg-dark-surface-container-low border-b border-dark-outline-variant">
+        <div class="max-w-6xl mx-auto px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div class="lg:col-span-4 flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary uppercase">Why Choose Me</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface text-balance">
+              Focused on Craft &amp; Reliability
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+              Every project is built from the ground up with clean structure, clear communication, and long-term maintainability in mind.
+            </p>
+          </div>
+
+          <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <div class="flex items-start gap-gutter-md p-gutter-md rounded-md bg-dark-surface-container border border-dark-outline-variant">
+              <span class="material-symbols-outlined text-title-lg text-dark-primary shrink-0" aria-hidden="true">palette</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Modern and professional designs</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Clean, contemporary layouts tailored to your brand rather than generic templates.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-gutter-md p-gutter-md rounded-md bg-dark-surface-container border border-dark-outline-variant">
+              <span class="material-symbols-outlined text-title-lg text-dark-primary shrink-0" aria-hidden="true">devices</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Mobile-friendly websites</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Responsive layouts tested across phones, tablets, and desktop screens.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-gutter-md p-gutter-md rounded-md bg-dark-surface-container border border-dark-outline-variant">
+              <span class="material-symbols-outlined text-title-lg text-dark-secondary shrink-0" aria-hidden="true">signpost</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">User-friendly navigation</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Clear information hierarchy so visitors find what they need without friction.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-gutter-md p-gutter-md rounded-md bg-dark-surface-container border border-dark-outline-variant">
+              <span class="material-symbols-outlined text-title-lg text-dark-primary shrink-0" aria-hidden="true">search</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">SEO-friendly structure</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Semantic HTML headings, clean metadata, and fast-loading assets.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-gutter-md p-gutter-md rounded-md bg-dark-surface-container border border-dark-outline-variant">
+              <span class="material-symbols-outlined text-title-lg text-dark-secondary shrink-0" aria-hidden="true">forum</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Clear communication</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Regular progress updates and plain-spoken answers throughout the build.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-gutter-md p-gutter-md rounded-md bg-dark-surface-container border border-dark-outline-variant">
+              <span class="material-symbols-outlined text-title-lg text-dark-primary shrink-0" aria-hidden="true">center_focus_strong</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Attention to detail</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Consistent spacing, accessible contrast, and polished interactive states.</p>
+              </div>
+            </div>
+
+            <div class="sm:col-span-2 flex items-start gap-gutter-md p-gutter-md rounded-md bg-dark-surface-container border border-dark-outline-variant">
+              <span class="material-symbols-outlined text-title-lg text-success shrink-0" aria-hidden="true">schedule</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Reliable project delivery</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Agreed milestones, clean handover, and dependable support after launch.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Testimonials (Luminous Slate Stage) -->
+      <section id="testimonials" class="py-section bg-dark-surface text-dark-on-surface border-b border-dark-outline-variant">
+        <div class="max-w-6xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm max-w-2xl">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary uppercase">Testimonials</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface text-balance">
+              Client Feedback
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+              Verified client reviews will appear here as freelance engagements conclude. Below are sample layout placeholders.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+            <article class="flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-dark-surface-container border border-dashed border-dark-outline-variant">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="material-symbols-outlined text-headline-md text-dark-on-surface-variant" aria-hidden="true">format_quote</span>
+                  <span data-design-text-token="label-sm" class="px-2.5 py-0.5 rounded-full bg-dark-surface-container-high border border-dark-outline-variant font-label text-label-sm text-dark-on-surface-variant">Sample Placeholder</span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant italic">
+                  &#34;Client testimonial placeholder — space reserved for verified feedback on communication, design clarity, and project delivery.&#34;
+                </p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-dark-outline-variant flex items-center gap-gutter-sm">
+                <span class="w-9 h-9 rounded-full bg-dark-surface-container-high border border-dark-outline-variant inline-flex items-center justify-center text-dark-on-surface-variant">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>
+                </span>
+                <div class="flex flex-col">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Client Name Placeholder</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Role &amp; Company</span>
+                </div>
+              </footer>
+            </article>
+
+            <article class="flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-dark-surface-container border border-dashed border-dark-outline-variant">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="material-symbols-outlined text-headline-md text-dark-on-surface-variant" aria-hidden="true">format_quote</span>
+                  <span data-design-text-token="label-sm" class="px-2.5 py-0.5 rounded-full bg-dark-surface-container-high border border-dark-outline-variant font-label text-label-sm text-dark-on-surface-variant">Sample Placeholder</span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant italic">
+                  &#34;Client testimonial placeholder — space reserved for verified feedback from upcoming business and startup website launches.&#34;
+                </p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-dark-outline-variant flex items-center gap-gutter-sm">
+                <span class="w-9 h-9 rounded-full bg-dark-surface-container-high border border-dark-outline-variant inline-flex items-center justify-center text-dark-on-surface-variant">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>
+                </span>
+                <div class="flex flex-col">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Client Name Placeholder</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Role &amp; Company</span>
+                </div>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. Contact Section -->
+      <section id="contact" class="py-section bg-dark-surface-container-low">
+        <div class="max-w-6xl mx-auto px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <!-- Left Info & Direct Channels -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary uppercase">Contact</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface text-balance">
+                Have a Project in Mind? Let&#39;s Talk!
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+                Whether you need a new website or want to improve your existing one, I&#39;d love to hear about your project.
+              </p>
+            </div>
+
+            <!-- WhatsApp CTA -->
+            <a href="https://wa.me/15550192834" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded bg-success text-on-success font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+              <span data-design-text-token="label-lg">Chat on WhatsApp</span>
+            </a>
+
+            <!-- Direct Contact Details (Anonymous Studio) -->
+            <div class="flex flex-col gap-gutter-md p-gutter-lg rounded-md bg-dark-surface-container border border-dark-outline-variant">
+              <div class="flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-title-lg text-dark-primary" aria-hidden="true">mail</span>
+                <div class="flex flex-col">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Studio Email</span>
+                  <a href="mailto:hello@devorastudio.example.com" class="font-body text-body-md text-dark-on-surface hover:text-dark-primary">hello@devorastudio.example.com</a>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-title-lg text-dark-primary" aria-hidden="true">shield_lock</span>
+                <div class="flex flex-col">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Identity</span>
+                  <span class="font-body text-body-md text-dark-on-surface">Anonymous Studio · Direct Delivery</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form (Crisp Light Card on Twilight Slate) -->
+          <div class="lg:col-span-7 p-gutter-lg md:p-gutter-xl rounded-md bg-dark-surface-container border border-dark-outline-variant">
+            <form id="project-contact-form" novalidate class="flex flex-col gap-gutter-md">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <!-- Full Name -->
+                <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface">Full Name *</span>
+                  <input id="field-name" name="name" type="text" required placeholder="Jane Smith" class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-md py-3 font-body text-body-md text-dark-on-surface placeholder:text-dark-on-surface-variant focus:border-dark-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+                </label>
+
+                <!-- Email Address -->
+                <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface">Email Address *</span>
+                  <input id="field-email" name="email" type="email" inputmode="email" required placeholder="jane@company.com" class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-md py-3 font-body text-body-md text-dark-on-surface placeholder:text-dark-on-surface-variant focus:border-dark-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+                </label>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <!-- Business Name -->
+                <label class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface">Business Name (optional)</span>
+                  <input id="field-business" name="business" type="text" placeholder="Your Company LLC" class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-md py-3 font-body text-body-md text-dark-on-surface placeholder:text-dark-on-surface-variant focus:border-dark-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+                </label>
+
+                <!-- Type of Website -->
+                <label class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface">Type of Website *</span>
+                  <select id="field-type" name="websiteType" required class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-md py-3 font-body text-body-md text-dark-on-surface focus:border-dark-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+                    <option value>Select website type</option>
+                    <option value="Business Website">Business Website</option>
+                    <option value="Landing Page">Landing Page</option>
+                    <option value="Portfolio Website">Portfolio Website</option>
+                    <option value="E-commerce Store">E-commerce Store</option>
+                    <option value="Website Redesign">Website Redesign</option>
+                    <option value="Website Maintenance">Website Maintenance</option>
+                    <option value="Business Analytics">Business Analytics &amp; Tracking</option>
+                  </select>
+                </label>
+              </div>
+
+              <!-- Project Budget -->
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface">Project Budget (optional)</span>
+                <select id="field-budget" name="budget" class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-md py-3 font-body text-body-md text-dark-on-surface focus:border-dark-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+                  <option value>Prefer to discuss</option>
+                  <option value="Under $75">Under $75</option>
+                  <option value="$75 - $120">$75 – $120</option>
+                  <option value="$120 - $200">$120 – $200</option>
+                  <option value="$200+">$200+</option>
+                </select>
+              </label>
+
+              <!-- Project Details -->
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface">Project Details *</span>
+                <textarea id="field-details" name="details" rows="4" required placeholder="Tell me about your business, goals, and timeline..." class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-md py-3 font-body text-body-md text-dark-on-surface placeholder:text-dark-on-surface-variant focus:border-dark-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary"></textarea>
+              </label>
+
+              <!-- Validation / Status Feedback -->
+              <div id="form-feedback" role="alert" hidden class="p-gutter-md rounded border text-body-sm font-body"></div>
+
+              <!-- Submit Button -->
+              <div class="pt-gutter-xs">
+                <button type="submit" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3.5 rounded bg-dark-primary-container text-dark-on-primary-container font-label text-label-lg hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary transition-opacity duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+                  <span data-design-text-token="label-lg">Submit Project</span>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 9. Footer (Deep Twilight Slate Bookend) -->
+    <footer class="bg-dark-surface-container-lowest text-dark-on-surface border-t border-dark-outline-variant py-gutter-xl">
+      <div class="max-w-6xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-lg">
+          <div class="md:col-span-5 flex flex-col gap-gutter-sm">
+            <a href="#home" class="inline-flex items-center gap-gutter-sm text-dark-on-surface">
+              <span class="inline-flex items-center justify-center w-8 h-8 rounded bg-dark-primary-container text-dark-on-primary-container">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">shield_lock</span>
+              </span>
+              <span data-design-text-token="title-lg" class="font-headline text-title-lg text-dark-on-surface">DEVORA // ANON</span>
+            </a>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant max-w-sm">
+              Anonymous freelance web studio building modern, responsive, and user-friendly websites for businesses, startups, and entrepreneurs.
+            </p>
+          </div>
+
+          <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+            <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface">Navigation</h3>
+            <ul class="flex flex-col gap-gutter-xs">
+              <li><a href="#home" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-primary">Home</a></li>
+              <li><a href="#about" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-primary">About</a></li>
+              <li><a href="#services" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-primary">Services</a></li>
+              <li><a href="#portfolio" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-primary">Portfolio</a></li>
+              <li><a href="#process" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-primary">My Process</a></li>
+              <li><a href="#contact" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-primary">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+            <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface">Services</h3>
+            <ul class="flex flex-col gap-gutter-xs">
+              <li><a href="#services" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-primary">Business Websites</a></li>
+              <li><a href="#services" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-primary">Landing Pages</a></li>
+              <li><a href="#services" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-primary">Portfolio Websites</a></li>
+              <li><a href="#services" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-primary">E-commerce Stores</a></li>
+              <li><a href="#services" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-primary">Website Redesign &amp; Care</a></li>
+            </ul>
+          </div>
+
+          <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+            <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface">Connect</h3>
+            <ul class="flex flex-col gap-gutter-xs">
+              <li><a href="mailto:hello@devorastudio.example.com" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-primary">Studio Email</a></li>
+              <li><a href="https://wa.me/15550192834" target="_blank" rel="noopener noreferrer" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-primary">WhatsApp</a></li>
+              <li><a href="#contact" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-primary">Project Brief</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="pt-gutter-lg border-t border-dark-outline-variant flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">
+            © 2026 DEVORA // ANON. All rights reserved.
+          </p>
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">
+            Built with React, Vite &amp; Tailwind CSS architecture
+          </p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Project Preview Modal -->
+  <div id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden class="fixed inset-0 z-50 flex items-center justify-center p-gutter-md bg-dark-surface-container-lowest/90">
+    <div class="w-full max-w-2xl rounded-lg bg-dark-surface-container border border-dark-outline-variant overflow-hidden flex flex-col">
+      <div class="flex items-center justify-between px-gutter-lg py-gutter-md border-b border-dark-outline-variant">
+        <div class="flex items-center gap-gutter-sm">
+          <span id="modal-badge" data-design-text-token="label-sm" class="px-2.5 py-0.5 rounded-full font-label text-label-sm"></span>
+          <span id="modal-category" data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant"></span>
+        </div>
+        <button id="modal-close" type="button" aria-label="Close project preview" class="inline-flex items-center justify-center w-9 h-9 rounded border border-dark-outline-variant bg-dark-surface-container-high text-dark-on-surface hover:text-dark-primary">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div class="p-gutter-lg flex flex-col gap-gutter-md">
+        <img id="modal-image" src alt class="w-full aspect-video rounded object-cover border border-dark-outline-variant">
+        <h3 id="modal-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface"></h3>
+        <p id="modal-description" data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant"></p>
+        <div id="modal-actions" class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs"></div>
+      </div>
+    </div>
+  </div>
+
+  <script data-stitch-original-script="0e322dd4094ff2d4===../../images/live_aurelia_estate.jpg|||13c2d9e5655f2756===../../images/live_shopeasy.jpg|||88a5331c53e195bc===../../images/live_urban_plate.jpg|||d27815f0cdd22543===../../images/demo_business_concept.jpg|||88a5331c53e195bc===../../images/live_urban_plate.jpg|||93b6866654db8b73===../../images/demo_portfolio_concept.jpg|||13c2d9e5655f2756===../../images/live_shopeasy.jpg">
+    (function () {
+      // Mobile menu toggle
+      const menuToggle = document.getElementById('mobile-menu-toggle');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const menuIcon = document.getElementById('mobile-menu-icon');
+
+      if (menuToggle && mobileMenu && menuIcon) {
+        menuToggle.addEventListener('click', function () {
+          const isHidden = mobileMenu.hasAttribute('hidden');
+          if (isHidden) {
+            mobileMenu.removeAttribute('hidden');
+            menuToggle.setAttribute('aria-expanded', 'true');
+            menuIcon.textContent = 'close';
+          } else {
+            mobileMenu.setAttribute('hidden', '');
+            menuToggle.setAttribute('aria-expanded', 'false');
+            menuIcon.textContent = 'menu';
+          }
+        });
+
+        document.querySelectorAll('.mobile-nav-link').forEach(function (link) {
+          link.addEventListener('click', function () {
+            mobileMenu.setAttribute('hidden', '');
+            menuToggle.setAttribute('aria-expanded', 'false');
+            menuIcon.textContent = 'menu';
+          });
+        });
+      }
+
+      // Service "Learn More" -> pre-fill Contact form & scroll
+      document.querySelectorAll('.service-learn-more').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const service = btn.getAttribute('data-service');
+          const select = document.getElementById('field-type');
+          const contactSection = document.getElementById('contact');
+          if (select && service) {
+            select.value = service;
+          }
+          if (contactSection) {
+            contactSection.scrollIntoView({ behavior: 'smooth' });
+          }
+        });
+      });
+
+      // Portfolio Filter Tabs
+      const filterButtons = document.querySelectorAll('.portfolio-filter');
+      const liveGroup = document.getElementById('live-websites-group');
+      const demoGroup = document.getElementById('demo-concepts-group');
+
+      filterButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const filter = btn.getAttribute('data-filter');
+          filterButtons.forEach(function (b) {
+            b.setAttribute('aria-selected', b === btn ? 'true' : 'false');
+            if (b === btn) {
+              b.classList.add('bg-dark-primary-container', 'text-dark-on-primary-container');
+              b.classList.remove('text-dark-on-surface-variant');
+            } else {
+              b.classList.remove('bg-dark-primary-container', 'text-dark-on-primary-container');
+              b.classList.add('text-dark-on-surface-variant');
+            }
+          });
+
+          if (liveGroup && demoGroup) {
+            if (filter === 'all') {
+              liveGroup.removeAttribute('hidden');
+              demoGroup.removeAttribute('hidden');
+            } else if (filter === 'live') {
+              liveGroup.removeAttribute('hidden');
+              demoGroup.setAttribute('hidden', '');
+            } else if (filter === 'demo') {
+              liveGroup.setAttribute('hidden', '');
+              demoGroup.removeAttribute('hidden');
+            }
+          }
+        });
+      });
+
+      // Project Preview Modal
+      const projects = {
+        aurelia: {
+          title: 'Aurelia Estate',
+          category: 'Real Estate Website',
+          badge: 'Live Website',
+          isLive: true,
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrCA2TC6gkj5dPnxsDHKCl_pGdRxVnkzqZDsxx68l8OxrRHdbYZseq4ecBRtRTg6lcZn3u0nO4du31q2pdsorR-8VMvaTYH8xNCOP5CZ0QR0IftHW9FqF5yG6bL0p6KkE1h4Zy2WucIJNdWGk_7CKbg3SA1LbK5elCqjBxKkCH_NqJZ5-nx_yGPERjS5QHHuyFo-Y1BtcbvJiKQUm3cBRwAeZEUGWn_KM6jFJlgArQydup4VEoYXLdGVWn1HgWE',
+          description: 'A live real estate website deployed on Vercel, designed to showcase residential properties with clean photography, structured property details, and responsive navigation across desktop and mobile.',
+          url: 'https://aureliaestate-one.vercel.app'
+        },
+        shopeasy: {
+          title: 'ShopEasy',
+          category: 'E-commerce Storefront',
+          badge: 'Live Website',
+          isLive: true,
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrBeoY9m2EeW0fXVbTSDHmMAWL52BBDL3y2GxfXdHdXrM5fK5493K0Kbd7KBZzM-MGmW_cXhR6uaiwJIZU0jhA0OCG7KLy6-Aiwrst2EmlxE4XQWRyWasdRkPigyXQw0Flk3cD2GvYmwfVtRn4ZjwbZ5UC8mWFf5ZTXDVjKzL6n4ifq7ftmL-Ec1gO2cRTKi2ycE89XSNFt-t-qJO0t4V1mRWmZWxfrLFQtUbp_yCNtYxsh0hhwfyw',
+          description: 'A live e-commerce web application deployed on Vercel featuring product browsing, category structure, and a clean shopping cart workflow.',
+          url: 'https://shopeasy-rho-five.vercel.app'
+        },
+        urbanplate: {
+          title: 'The Urban Plate',
+          category: 'Restaurant Website',
+          badge: 'Live Website',
+          isLive: true,
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrAcu_VblXyBSBCIAmtOTFF0afmsZb4qQxYxzLVSy6PTepNLplW5EX-c_Jiv0UwwPv94e4nBSJi-p5AkpxfWy-wGX1pFK7VeQ0QpUuklBGjoaC_ZsJqg-nz_xBnQV68VGVdULErM2BGeNWc15cMeInz8uKye0zv5XZKAdfNRSVfZ-kU_tX7QRY_KFqDayyugh242dlKxmGfZwvBdydfjX-3jtj-NfY1XJAVcpeNYSWAffiBd99rjlJrkrQ',
+          description: 'A live restaurant website deployed on Vercel presenting menus, atmosphere, and dining information in an inviting, mobile-friendly layout.',
+          url: 'https://theurbanplate-one.vercel.app/'
+        },
+        'demo-business': {
+          title: 'Business Website Concept',
+          category: 'Business Website',
+          badge: 'Demo Project',
+          isLive: false,
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrCiedKVBOm4CgzveUfPd-2aDY7kD7kfQnshFnsUQLHvN514JMdXi6t0cgJ3VuPjiUUlzrlihnCwtrEJvQiK8fxNPRbVUQL-ZZ_31wvGZ9rhCAV_jZjscVrZCkeem15h5gT7BWhZytg1h2VKsJizwcTNhaeWNU_NVhqGcu92pt9WCEmecGmsoBMfKJx5dF-DSh_7mNOO5dgBV5P3uEVsZ2deAK1RltCBP_ey3EwAnAnvNrGG8OV8ot6QWG7RS4ADgQ',
+          description: 'Demonstration concept built to illustrate how a service-based business can structure its value proposition, service offerings, and lead capture form.'
+        },
+        'demo-restaurant': {
+          title: 'Restaurant Website Concept',
+          category: 'Hospitality',
+          badge: 'Demo Project',
+          isLive: false,
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrAcu_VblXyBSBCIAmtOTFF0afmsZb4qQxYxzLVSy6PTepNLplW5EX-c_Jiv0UwwPv94e4nBSJi-p5AkpxfWy-wGX1pFK7VeQ0QpUuklBGjoaC_ZsJqg-nz_xBnQV68VGVdULErM2BGeNWc15cMeInz8uKye0zv5XZKAdfNRSVfZ-kU_tX7QRY_KFqDayyugh242dlKxmGfZwvBdydfjX-3jtj-NfY1XJAVcpeNYSWAffiBd99rjlJrkrQ',
+          description: 'Demonstration concept highlighting a digital dining menu, opening hours, and reservation inquiry layout for local restaurants and cafes.'
+        },
+        'demo-portfolio': {
+          title: 'Personal Portfolio Concept',
+          category: 'Personal Brand',
+          badge: 'Demo Project',
+          isLive: false,
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrAFayHUbcaTP2PYfQsOIPMLcByOeyT02E69Yl_9drapRrmniXhPLEfOqgA9PcN5QPpjem6VRfCa6MZAQCMozIQe6wfPCQ2bhr2zGDCDW0C9FyB4nxJk0A9eQzJfLyhR2_VBw-2raAweeylxBN3OuyNjhXpPvzuGP88oMxBOzNvfbAQ7XaQVYz2_gLM_KBD7plxJAB7LVHPczAmn1d-zLNDjGJOOMV1M7M75AjpexMrfyIFIzUwlu-zGt6yFKPyLqA',
+          description: 'Demonstration concept designed for consultants, creators, and freelancers looking to present selected work and direct contact options cleanly.'
+        },
+        'demo-ecommerce': {
+          title: 'E-commerce Website Concept',
+          category: 'E-commerce',
+          badge: 'Demo Project',
+          isLive: false,
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrBeoY9m2EeW0fXVbTSDHmMAWL52BBDL3y2GxfXdHdXrM5fK5493K0Kbd7KBZzM-MGmW_cXhR6uaiwJIZU0jhA0OCG7KLy6-Aiwrst2EmlxE4XQWRyWasdRkPigyXQw0Flk3cD2GvYmwfVtRn4ZjwbZ5UC8mWFf5ZTXDVjKzL6n4ifq7ftmL-Ec1gO2cRTKi2ycE89XSNFt-t-qJO0t4V1mRWmZWxfrLFQtUbp_yCNtYxsh0hhwfyw',
+          description: 'Demonstration storefront concept showcasing scannable product grids, clear pricing hierarchy, and mobile-first checkout usability.'
+        }
+      };
+
+      const modal = document.getElementById('project-modal');
+      const modalClose = document.getElementById('modal-close');
+      const modalTitle = document.getElementById('modal-title');
+      const modalCategory = document.getElementById('modal-category');
+      const modalBadge = document.getElementById('modal-badge');
+      const modalImage = document.getElementById('modal-image');
+      const modalDescription = document.getElementById('modal-description');
+      const modalActions = document.getElementById('modal-actions');
+
+      function closeModal() {
+        if (modal) modal.setAttribute('hidden', '');
+      }
+
+      document.querySelectorAll('.view-project-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const key = btn.getAttribute('data-project');
+          const data = projects[key];
+          if (!data || !modal) return;
+
+          modalTitle.textContent = data.title;
+          modalCategory.textContent = data.category;
+          modalBadge.textContent = data.badge;
+          modalBadge.className = data.isLive
+            ? 'px-2.5 py-0.5 rounded-full font-label text-label-sm bg-success text-on-success'
+            : 'px-2.5 py-0.5 rounded-full font-label text-label-sm bg-dark-surface-container-high border border-dark-outline-variant text-dark-primary';
+
+          modalImage.src = data.image;
+          modalImage.alt = data.title + ' preview';
+          modalDescription.textContent = data.description;
+
+          modalActions.innerHTML = '';
+          if (data.isLive && data.url) {
+            const liveLink = document.createElement('a');
+            liveLink.href = data.url;
+            liveLink.target = '_blank';
+            liveLink.rel = 'noopener noreferrer';
+            liveLink.className = 'inline-flex items-center gap-gutter-xs px-gutter-lg py-2.5 rounded bg-dark-primary-container text-dark-on-primary-container font-label text-label-lg hover:opacity-90';
+            liveLink.textContent = 'Visit Live Site';
+            modalActions.appendChild(liveLink);
+          }
+
+          const quoteBtn = document.createElement('a');
+          quoteBtn.href = '#contact';
+          quoteBtn.className = 'inline-flex items-center gap-gutter-xs px-gutter-lg py-2.5 rounded border border-dark-outline-variant bg-dark-surface-container-high text-dark-on-surface font-label text-label-lg hover:border-dark-primary';
+          quoteBtn.textContent = 'Request a Similar Site';
+          quoteBtn.addEventListener('click', closeModal);
+          modalActions.appendChild(quoteBtn);
+
+          modal.removeAttribute('hidden');
+        });
+      });
+
+      if (modalClose) modalClose.addEventListener('click', closeModal);
+      if (modal) {
+        modal.addEventListener('click', function (e) {
+          if (e.target === modal) closeModal();
+        });
+      }
+
+      // Contact Form Validation & Submission Feedback
+      const form = document.getElementById('project-contact-form');
+      const feedback = document.getElementById('form-feedback');
+
+      if (form && feedback) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          const name = document.getElementById('field-name').value.trim();
+          const email = document.getElementById('field-email').value.trim();
+          const websiteType = document.getElementById('field-type').value.trim();
+          const details = document.getElementById('field-details').value.trim();
+
+          const emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+
+          if (!name || !emailValid || !websiteType || !details) {
+            feedback.removeAttribute('hidden');
+            feedback.className = 'p-gutter-md rounded border border-dark-error bg-dark-error-container text-dark-on-error-container text-body-sm font-body';
+            feedback.textContent = 'Please complete your name, a valid email address, website type, and project details.';
+            return;
+          }
+
+          feedback.removeAttribute('hidden');
+          feedback.className = 'p-gutter-md rounded border border-success bg-dark-surface-container-high text-dark-on-surface text-body-sm font-body';
+          feedback.textContent = 'Thank you, ' + name + '! Your project inquiry for a ' + websiteType + ' has been validated and prepared. Connect your Formspree or EmailJS endpoint in production to receive submissions directly.';
+          form.reset();
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

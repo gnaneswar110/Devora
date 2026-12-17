@@ -1,0 +1,148 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-accent-blue: #0F766E;
+  --color-accent-purple: #9B4500;
+  --color-success: #10B981;
+  --color-on-success: #022C22;
+
+  --color-light-primary: #005C55;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #0F766E;
+  --color-light-on-primary-container: #A3FAEF;
+  --color-light-secondary: #9B4500;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FD8A42;
+  --color-light-on-secondary-container: #682C00;
+  --color-light-tertiary: #7F4025;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #FFF8F5;
+  --color-light-on-background: #1E1B19;
+  --color-light-surface: #FFF8F5;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #FAF2EE;
+  --color-light-surface-container: #F4ECE8;
+  --color-light-surface-container-high: #EEE7E3;
+  --color-light-surface-container-highest: #E9E1DD;
+  --color-light-on-surface: #1E1B19;
+  --color-light-on-surface-variant: #3E4947;
+  --color-light-outline: #6E7977;
+  --color-light-outline-variant: #BDC9C6;
+
+  --color-dark-primary: #80D5CB;
+  --color-dark-on-primary: #003733;
+  --color-dark-primary-container: #0F766E;
+  --color-dark-on-primary-container: #A3FAEF;
+  --color-dark-secondary: #FFB68E;
+  --color-dark-on-secondary: #532200;
+  --color-dark-secondary-container: #AB4C00;
+  --color-dark-on-secondary-container: #FFE2D5;
+  --color-dark-tertiary: #FFB598;
+  --color-dark-on-tertiary: #552007;
+  --color-dark-error: #FFB4AB;
+  --color-dark-on-error: #690005;
+  --color-dark-error-container: #93000A;
+  --color-dark-on-error-container: #FFDAD6;
+  --color-dark-background: #161311;
+  --color-dark-on-background: #E9E1DD;
+  --color-dark-surface: #161311;
+  --color-dark-surface-container-lowest: #100E0C;
+  --color-dark-surface-container-low: #1E1B19;
+  --color-dark-surface-container: #221F1D;
+  --color-dark-surface-container-high: #2D2927;
+  --color-dark-surface-container-highest: #383432;
+  --color-dark-on-surface: #E9E1DD;
+  --color-dark-on-surface-variant: #BDC9C6;
+  --color-dark-outline: #889391;
+  --color-dark-outline-variant: #3E4947;
+
+  --font-display: "Red Hat Display", sans-serif;
+  --font-headline: "Red Hat Display", sans-serif;
+  --font-title: "Red Hat Display", sans-serif;
+  --font-body: "Commissioner", sans-serif;
+  --font-label: "Source Code Pro", monospace;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 80px;
+  --spacing-page-margin: 24px;
+
+  --text-display-lg: 3.5rem;
+  --text-display-lg--line-height: 4rem;
+  --text-display-lg--letter-spacing: -1px;
+
+  --text-display-lg-mobile: 2rem;
+  --text-display-lg-mobile--line-height: 2.375rem;
+  --text-display-lg-mobile--letter-spacing: -0.5px;
+
+  --text-headline-lg: 2.25rem;
+  --text-headline-lg--line-height: 2.75rem;
+  --text-headline-lg--letter-spacing: -0.5px;
+
+  --text-headline-lg-mobile: 1.75rem;
+  --text-headline-lg-mobile--line-height: 2.125rem;
+  --text-headline-lg-mobile--letter-spacing: -0.25px;
+
+  --text-headline-md: 1.5rem;
+  --text-headline-md--line-height: 2rem;
+  --text-headline-md--letter-spacing: -0.2px;
+
+  --text-title-lg: 1.25rem;
+  --text-title-lg--line-height: 1.75rem;
+
+  --text-title-md: 1rem;
+  --text-title-md--line-height: 1.5rem;
+
+  --text-body-lg: 1.125rem;
+  --text-body-lg--line-height: 1.75rem;
+
+  --text-body-md: 1rem;
+  --text-body-md--line-height: 1.5rem;
+
+  --text-body-sm: 0.875rem;
+  --text-body-sm--line-height: 1.25rem;
+
+  --text-label-lg: 0.875rem;
+  --text-label-lg--line-height: 1.25rem;
+  --text-label-lg--letter-spacing: 0.1px;
+
+  --text-label-sm: 0.75rem;
+  --text-label-sm--line-height: 1rem;
+  --text-label-sm--letter-spacing: 0.4px;
+}
+
+.card-3d {
+  transform: perspective(1100px) rotateY(-5deg) rotateX(2deg);
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.card-3d:hover {
+  transform: perspective(1100px) rotateY(0deg) rotateX(0deg) translateY(-4px);
+}
+
+@media (max-width: 1023px) {
+  .card-3d {
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .card-3d {
+    transform: none;
+  }
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
